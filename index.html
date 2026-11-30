@@ -1,6 +1,6 @@
 <html>
  <head>
-  <title> Wesbite </title>
+  <title> V1.00 </title>
  </head>
  <body>
   <h3>List of known cities in Israel!!❤️</h3>
@@ -57,27 +57,5 @@
 </video>
 <audio controls src="P. Diddy - I Need a Girl Part 2 (Official Music Video) (1).mp3">
 </audio>
-  <span id="updated">Loading...</span>
-
-<script>
-const user = "AdamHajyehya", repo = "AdamHaj";
-
-async function update() {
-  const r = await fetch(`https://api.github.com/repos/${user}/${repo}/commits`);
-  const d = await r.json();
-  const date = new Date(d[0].commit.committer.date);
-
-  const refresh = () => {
-    const s = (Date.now() - date) / 1000;
-    document.getElementById("updated").textContent =
-      s < 60 ? "Just now" :
-      s < 3600 ? Math.floor(s / 60) + "m ago" :};
-
-  refresh();
-  setInterval(refresh, 60000);
-}
-
-update();
-</script>
  </body>
 </html>
